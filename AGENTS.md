@@ -67,6 +67,12 @@ For DevOps, infrastructure, deployment, security, GitOps, and service work:
   its component model maps onto the same MVVM split used elsewhere in the
   portfolio. Record the reason in this repo's `AGENTS.md` when a different
   stack is a deliberate exception.
+  - **Exception for this repo**: every project here targets .NET Framework
+    4.0 and the repo already contains both WPF and Web Forms applications.
+    Introducing Blazor for a new UI surface would mean standing up a third,
+    modern SDK-style stack alongside two legacy ones; new UI work stays on
+    the existing WPF/Web Forms structure unless a migration is explicitly
+    scoped.
 - Unit-test ViewModels, parsers, and business/domain logic; keep those tests
   free of filesystem, network, database, or UI-thread dependencies.
 - Add integration tests where a change crosses a boundary a unit test can't
